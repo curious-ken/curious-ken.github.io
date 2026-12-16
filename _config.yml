@@ -1,0 +1,18 @@
+title: Snowboard Heroes
+description: >-
+  Snowboard Heroes is an arcade snowboarding combat racer for Android.
+  Race through 12 courses across 4 cup chapters, outmaneuver rivals with snow weapons,
+  pull off tricks, and chase the podium in a stylized 60 FPS world.
+url: "https://curious-ken.github.io"
+baseurl: ""
+theme: null
+plugins: []
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
